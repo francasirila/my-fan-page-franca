@@ -1,0 +1,41 @@
+
+
+.grid{
+ display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-top: 2rem;
+  align-items: start;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  background: #73034C;
+  border-radius: 12px; 
+  padding: 16px;       
+  box-shadow: 0 4px 14px #0000004d;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
