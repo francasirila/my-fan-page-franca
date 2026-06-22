@@ -12,7 +12,7 @@ export default function RootLayout({ children }) {
       <body>
         <Nav />
         {children}
-        <footer style={{ marginTop: "8rem", textAlign: "center", color: "white" }}>
+        <footer style={{ marginTop: "8rem", textAlign: "center", color: "white", fontSize: "20px"}}>
           It's your girl Sirila 💙
         </footer>
       </body>
