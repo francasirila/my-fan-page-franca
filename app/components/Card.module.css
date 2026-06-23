@@ -1,22 +1,17 @@
 .card {
   background: #590209b4;
   
-  
-
-
-
-  width: 250px;
+    width: 250px;
   height: 50vh;
   border-radius: 16px;
   padding: 3.5rem;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
   transition: transform 0.15s ease, box-shadow 0.15s ease;
   
   
 }
 .card:hover {
   transform: translateY(-8px);
-  box-shadow: #730240;
+  box-shadow: 0 0px 14px 0 whitesmoke;
 
 
 }
